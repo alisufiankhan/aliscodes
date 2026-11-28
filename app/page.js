@@ -226,35 +226,29 @@ export default function Home() {
 
       <div className="divider"></div>
 
-      {/* 4. Two Ways to Work With Me Section */}
+      {/* 4. Ways We Can Work Together */}
       <section id="work">
-        <h2 className="section-title">two ways to work with me</h2>
-        <p className="section-subtitle">different problems, different pages. pick yours.</p>
+        <h2 className="section-title">ways we can work together</h2>
+        <p className="section-subtitle">tell me what you’re working on and we’ll take it from there.</p>
 
         <div id="rates" className="work-grid">
           {/* Card 1: For AI Brands */}
           <div className="work-card spotlight-card">
             <div>
               <span className="work-card-tag tag-brands">FOR AI BRANDS</span>
-              <h3 className="work-card-title">sponsored content that gets used</h3>
+              <h3 className="work-card-title">let’s make something people want to watch</h3>
               <p className="work-card-desc">
-                i install your tool, build something real with it, then make the content. no scripted demos. reels, x threads, newsletter placements.
+                i’ll try your product, make something with it, then share what i think. i create x posts, instagram reels, and newsletter features.
               </p>
-              <ul className="work-card-list">
-                <li><span className="check-icon">&#10003;</span> single x post from $150</li>
-                <li><span className="check-icon">&#10003;</span> ig reel from $200</li>
-                <li><span className="check-icon">&#10003;</span> multi-platform package from $500</li>
-              </ul>
             </div>
             <div>
-              <button
-                type="button"
+              <a
                 className="btn-primary"
                 style={{ width: '100%' }}
-                onClick={() => setRateCardOpen(true)}
+                href="mailto:alisufiancodes@gmail.com?subject=Media%20kit%20request"
               >
-                get the media kit
-              </button>
+                ask for the media kit
+              </a>
             </div>
           </div>
 
@@ -262,14 +256,14 @@ export default function Home() {
           <div className="work-card spotlight-card">
             <div>
               <span className="work-card-tag tag-founders">FOR FOUNDERS</span>
-              <h3 className="work-card-title">your ai-built saas is broken</h3>
+              <h3 className="work-card-title">need help getting your app ready to launch?</h3>
               <p className="work-card-desc">
-                you vibe-coded something to 90% and hit a wall. i finish it, fix it, and ship it. free scope call first, no form.
+                if you’ve built most of your app but hit a snag, i can help sort out the issues and get it live. we can start with a free call.
               </p>
               <ul className="work-card-list">
-                <li><span className="check-icon">&#10003;</span> codebase audit & repair</li>
-                <li><span className="check-icon">&#10003;</span> final 10% to launch</li>
-                <li><span className="check-icon">&#10003;</span> completemysaas.com</li>
+                <li><span className="check-icon">&#10003;</span> find and fix code issues</li>
+                <li><span className="check-icon">&#10003;</span> finish the parts holding up launch</li>
+                <li><span className="check-icon">&#10003;</span> see what i do at completemysaas.com</li>
               </ul>
             </div>
             <div>
@@ -281,7 +275,7 @@ export default function Home() {
                 data-cal-namespace="mvp-building"
                 data-cal-config='{"layout":"month_view","useSlotsViewOnSmallScreen":"true"}'
               >
-                book a scope call
+                book a free call
               </button>
             </div>
           </div>
