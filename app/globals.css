@@ -199,16 +199,16 @@ section {
   margin-bottom: 1.75rem;
 }
 
-.profile-avatar-circle {
+.profile-avatar-square {
   width: 60px;
   height: 60px;
-  border-radius: 50%;
+  border-radius: 14px;
   background-color: #d1d5db;
   flex-shrink: 0;
   overflow: hidden;
 }
 
-.profile-avatar-circle img {
+.profile-avatar-square img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -1673,7 +1673,7 @@ body.screenbar-active .handwritten-signature {
     margin-bottom: 1.35rem;
   }
 
-  .profile-avatar-circle {
+  .profile-avatar-square {
     width: 52px;
     height: 52px;
   }
