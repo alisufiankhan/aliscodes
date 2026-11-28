@@ -144,7 +144,7 @@ export default function Home() {
       {/* 1. Hero / Intro Section */}
       <section className="hero">
         <div className="hero-profile">
-          <div className="profile-avatar-circle">
+          <div className="profile-avatar-square">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/assets/profile.png" alt="Ali Sufian" />
           </div>
