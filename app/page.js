@@ -238,8 +238,13 @@ export default function Home() {
               <span className="work-card-tag tag-brands">FOR AI BRANDS</span>
               <h3 className="work-card-title">let’s make something people want to watch</h3>
               <p className="work-card-desc">
-                i’ll try your product, make something with it, then share what i think. i create x posts, instagram reels, and newsletter features.
+                i’ll spend time with your product, find something worth showing, and share it with my audience.
               </p>
+              <ul className="work-card-list">
+                <li><span className="check-icon">&#10003;</span> a post on x</li>
+                <li><span className="check-icon">&#10003;</span> an instagram reel</li>
+                <li><span className="check-icon">&#10003;</span> a feature in my newsletter</li>
+              </ul>
             </div>
             <div>
               <a
