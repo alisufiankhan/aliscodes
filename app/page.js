@@ -164,11 +164,11 @@ export default function Home() {
         </div>
 
         <h1 className="hero-headline">
-          building apps, <span className="hero-handwriting-accent">testing ai tools</span>, and sharing it all with <span className="highlight">80k+ people</span>.
+          i'm ali. i build software and make videos about the tools i use.
         </h1>
 
         <p className="hero-bio">
-          when i review a tool, i've built something with it first. that's why 100+ brands have paid me to test theirs.
+          i try ai tools by building something with them. if one’s worth talking about, i’ll show what i made and how the tool held up.
         </p>
 
         <div className="hero-cta-group">
@@ -228,8 +228,8 @@ export default function Home() {
 
       {/* 4. Ways We Can Work Together */}
       <section id="work">
-        <h2 className="section-title">ways we can work together</h2>
-        <p className="section-subtitle">tell me what you’re working on and we’ll take it from there.</p>
+        <h2 className="section-title">have a project in mind?</h2>
+        <p className="section-subtitle">here are two ways we could work together.</p>
 
         <div id="rates" className="work-grid">
           {/* Card 1: For AI Brands */}
@@ -238,7 +238,7 @@ export default function Home() {
               <span className="work-card-tag tag-brands">FOR AI BRANDS</span>
               <h3 className="work-card-title">let’s make something people want to watch</h3>
               <p className="work-card-desc">
-                i’ll spend time with your product, find something worth showing, and share it with my audience.
+                i’ll try your product on something i’m building, then share the process with my audience.
               </p>
               <ul className="work-card-list">
                 <li><span className="check-icon">&#10003;</span> a post on x</li>
@@ -261,9 +261,9 @@ export default function Home() {
           <div className="work-card spotlight-card">
             <div>
               <span className="work-card-tag tag-founders">FOR FOUNDERS</span>
-              <h3 className="work-card-title">need help getting your app ready to launch?</h3>
+              <h3 className="work-card-title">need your vibe-coded app fixed?</h3>
               <p className="work-card-desc">
-                if you’ve built most of your app but hit a snag, i can help sort out the issues and get it live. we can start with a free call.
+                if your app is mostly built but you’re stuck on a bug or the last few pieces, i can help get it ready to ship. we can start with a free call.
               </p>
               <ul className="work-card-list">
                 <li><span className="check-icon">&#10003;</span> find and fix code issues</li>
@@ -372,114 +372,6 @@ export default function Home() {
               blurs chats, names and profile pictures in whatsapp web so nobody reads over your shoulder.
             </p>
           </a>
-        </div>
-      </section>
-
-      {/* 7. Things I Love Section */}
-      <section className="things-love-section">
-        <h2 className="section-title" style={{ marginBottom: '1.25rem' }}>things i love</h2>
-        <div className="love-chips-cloud">
-          {[
-            {
-              id: 'python',
-              icon: (
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-              ),
-              label: 'python',
-              image: '/assets/python.webp',
-            },
-
-            {
-              id: 'vibecoding',
-              icon: (
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                </svg>
-              ),
-              label: '2am vibe-coding',
-              image: '/assets/vibecoding.png',
-            },
-            {
-              id: 'aitools',
-              icon: (
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                </svg>
-              ),
-              label: 'useful ai tools',
-              image: '/assets/ai tools.png',
-            },
-            {
-              id: 'food',
-              icon: (
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
-                </svg>
-              ),
-              label: 'beef biryaani & grilled chicken',
-              image: '/assets/beef biryanii.png',
-            },
-            {
-              id: 'claude',
-              icon: (
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-                </svg>
-              ),
-              label: 'claude',
-              image: '/assets/claudeee.png',
-            },
-            {
-              id: 'porsche',
-              icon: (
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 2.8C1.4 11.3 1 12.1 1 13v3c0 .6.4 1 1 1h2"></path>
-                  <circle cx="7" cy="17" r="2"></circle>
-                  <circle cx="17" cy="17" r="2"></circle>
-                </svg>
-              ),
-              label: 'porsche 911 gt3',
-              image: '/assets/porsche 911.png',
-            },
-          ].map((item) => (
-            <div
-              key={item.id}
-              className={`love-chip-wrapper ${hoverImage === item.image ? 'active' : ''}`}
-              onMouseEnter={() => setHoverImage(item.image)}
-              onMouseLeave={() => setHoverImage(null)}
-              onClick={() => {
-                if (item.id === 'vibecoding') {
-                  window.dispatchEvent(new CustomEvent('toggle-vibecoding-audio'));
-                } else {
-                  setHoverImage(hoverImage === item.image ? null : item.image);
-                }
-              }}
-              style={item.id === 'vibecoding' ? { cursor: 'pointer' } : {}}
-              title={item.id === 'vibecoding' ? 'Click to toggle 2am vibe-coding mode 🎧' : undefined}
-            >
-              {hoverImage === item.image && (
-                <div className={`love-card-popup ${item.hoverType === 'text' ? 'love-card-text-popup' : ''}`}>
-                  {item.hoverType === 'text' ? (
-                    <div className="love-card-text-content">
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={item.image} alt="panda" className="love-card-panda-img" />
-                      <span className="love-card-quote">{item.text}</span>
-                    </div>
-                  ) : (
-                    /* eslint-disable-next-line @next/next/no-img-element */
-                    <img src={item.image} alt={item.label} className="love-card-img" />
-                  )}
-                </div>
-              )}
-              <div className="love-chip">
-                <span className="love-chip-icon">{item.icon}</span>
-                <span>{item.label}</span>
-              </div>
-            </div>
-          ))}
         </div>
       </section>
 
