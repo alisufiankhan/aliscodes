@@ -372,6 +372,49 @@ export default function Home() {
               blurs chats, names and profile pictures in whatsapp web so nobody reads over your shoulder.
             </p>
           </a>
+          {/* Project 5 */}
+          <a
+            href="https://chatyear.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="project-row spotlight-card"
+          >
+            <div className="project-row-header">
+              <h3 className="project-row-title">
+                chatyear
+                <svg className="project-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </h3>
+              <span className="badge-status status-live">live</span>
+            </div>
+            <p className="project-row-desc">
+              turns your whatsapp export into a year in review you can share.
+            </p>
+          </a>
+
+          {/* Project 6 */}
+          <a
+            href="https://nopeeking.fun/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="project-row spotlight-card"
+          >
+            <div className="project-row-header">
+              <h3 className="project-row-title">
+                nopeeking.fun
+                <svg className="project-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </h3>
+              <span className="badge-status status-live">live</span>
+            </div>
+            <p className="project-row-desc">
+              write a letter, choose when it opens, and send someone the sealed link.
+            </p>
+          </a>
         </div>
       </section>
 
